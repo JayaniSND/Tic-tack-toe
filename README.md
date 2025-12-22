@@ -5,6 +5,7 @@ Number of Players: 2
 Rule #1: 3 in a row of your Symbol to win (X or O)
 Rule #2: You can win horizontally, vertically or diagonally
 Rule #3: The players alternate every turn
+
 ![alt text](image.png)
 
 Features~
